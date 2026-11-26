@@ -1,0 +1,9 @@
+# KMSIT Koperasi Design Lock Candidate v2
+
+File: KMSIT-Koperasi-Design-Lock-Candidate-v2.zip
+Bytes: 134801641
+SHA-256: b4e7edf3178d91ae9ec311f508f9514c6bdb1f8ee1b0e04b386270a4e1eb7666
+ZIP entries: 498
+CRC validation: PASS
+
+Contains the REMED-002 design workspace, local prototype, source materials, reports, assets and v2 representative screenshots. Owner Design Lock decision remains pending.

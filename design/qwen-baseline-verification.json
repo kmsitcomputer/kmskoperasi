@@ -1,0 +1,20 @@
+{
+  "browser": "Safari 27.2 via safaridriver",
+  "route": "qwen-source/dist/index.html",
+  "viewport": [
+    1440,
+    900
+  ],
+  "title": "KMSIT Koperasi — Platform Digital Koperasi",
+  "brand": "KMSIT Koperasi",
+  "original_logo_loaded": true,
+  "local_css_loaded": true,
+  "runtime_errors": 0,
+  "external_asset_requests_observed": 0,
+  "screenshot": "screenshots/responsive/qwen-baseline-1440x900.png",
+  "notes": [
+    "Qwen landing composition retained; selected KMSIT brand name and original logo applied.",
+    "Bundled JS/CSS and original logo load from local paths.",
+    "Brand patch runs only in the local distributed baseline copy."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "navy": "#0B192F",
+    "blue": "#0099EF",
+    "green": "#52C900",
+    "orange": "#FF9800"
+  },
+  "font": "system-ui",
+  "status": "proposed"
+}

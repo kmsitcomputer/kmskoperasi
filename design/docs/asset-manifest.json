@@ -1,0 +1,222 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "b651abdb649a2f758b06325df4b735a538ef3b2d27408a1f1298d16b63ff790e"
+  },
+  {
+    "path": "archive/logo-alternative.png",
+    "sha256": "0d3293fb6297993c944dfef09b84f193d36c59198b9b44093a688fb5c16557cf"
+  },
+  {
+    "path": "archive/logo-initial.png",
+    "sha256": "17a2d3a12ddb35dcbe44d9cb2ba2682983c3b5948f73d0ec4635f9aa5b9846be"
+  },
+  {
+    "path": "archive/tenant-branding-revision.png",
+    "sha256": "47b0ec6f2b7d649a29a360d589df59d882afb1f683db26cc2fa6afcb7f99a74d"
+  },
+  {
+    "path": "assets/backgrounds/navy-grid.svg",
+    "sha256": "6932e6349ec6a3190e93d8068f4d0c22a3970d2e4e84de4c031259f8a145e415"
+  },
+  {
+    "path": "assets/icons/box.svg",
+    "sha256": "ccf2864d0eef883efc62936911b23ab25f40b866585265ffbe5ea14f6c2d460a"
+  },
+  {
+    "path": "assets/icons/chart.svg",
+    "sha256": "e190ea569194ec7ebe2de7792f509d19572c0caa6f8a8bc875697d047358ae05"
+  },
+  {
+    "path": "assets/icons/chat.svg",
+    "sha256": "9ecd39006b9f3ea34520959c3d9d08cb061973ed9a04180da047388f6641faf1"
+  },
+  {
+    "path": "assets/icons/file.svg",
+    "sha256": "2de804b7275e5be406e40efae78a5e6caf64cb44bc359f0ad892781c340396de"
+  },
+  {
+    "path": "assets/icons/home.svg",
+    "sha256": "273b90a8f2ec70ed7f10043bda42d64468821a8beabc5016d98b2aed641cd5ce"
+  },
+  {
+    "path": "assets/icons/printer.svg",
+    "sha256": "c6300b93d9daae61dbbab76ec350551c1a37bf2719f1d1f1eca902b0be2f2983"
+  },
+  {
+    "path": "assets/icons/settings.svg",
+    "sha256": "20fbbdeeb8f6f09245ca69814a1b0459226250172d8ec38ab66222f8fc5447e5"
+  },
+  {
+    "path": "assets/icons/shield.svg",
+    "sha256": "bad6469f685de4da08e48f17f3f2b7146298ae641bffbff183bb3a33db828ec0"
+  },
+  {
+    "path": "assets/icons/tenant.svg",
+    "sha256": "9d96960ed51af5bafc2ce02ca72c6efd87e1be96b6a3effe2b5fd3f4c64cc1c0"
+  },
+  {
+    "path": "assets/icons/users.svg",
+    "sha256": "04a4de967c4a1ab6dba16440632a96a474165ba92d811a0b97a294b21538c4fa"
+  },
+  {
+    "path": "assets/icons/wallet.svg",
+    "sha256": "b8c4c4debf4a886e5f24e69f4e06420c46fb21e742f8657c19924790ec62b9b1"
+  },
+  {
+    "path": "assets/illustrations/hero.svg",
+    "sha256": "2a8fd769029e3fc467e4383302f623ed79356f05300b367a7bf1ced4d291233a"
+  },
+  {
+    "path": "brand/app-icon-proposed.png",
+    "sha256": "b63c07b5aa9a1a6850b28038eb3ae265c20e5a025a154a0852649ee893895a93"
+  },
+  {
+    "path": "brand/favicon-proposed.ico",
+    "sha256": "17394dd0ec508b5e1c88b1738a83644e2f6bfaec3c5666838e77dca1c1d34161"
+  },
+  {
+    "path": "brand/logo-original.png",
+    "sha256": "1ba020914e5d5e55bb4b8e0ab1a17c29e3a67ecbcca00f958e2d64d775fa60e2"
+  },
+  {
+    "path": "brand/symbol-crop-draft.png",
+    "sha256": "ad2bb6de584fafcee9f1bb0bdb1bf19f137aef6b1c526e40e68b2e3bc541a749"
+  },
+  {
+    "path": "docs/baseline-v3.1.md",
+    "sha256": "aee751d58591058afc1adbdae9bcfa6e8e94a739194104f6d04562be9365193b"
+  },
+  {
+    "path": "docs/coverage.md",
+    "sha256": "cf41ebce2c81411d92ec0fac513d950307a3e75cffb4d66a736c26da1b4f2e25"
+  },
+  {
+    "path": "docs/design-tokens-proposed.json",
+    "sha256": "e52cef18dc943437ca9e7704e909bc0d87e3c52fde849bf305f28c1f7c5b8e9a"
+  },
+  {
+    "path": "docs/prototype-coverage.json",
+    "sha256": "90b951213a17d499f5480e8fc516ed556c50c7f3937f9283511c6231d90dee5c"
+  },
+  {
+    "path": "docs/verification.md",
+    "sha256": "e5b6af3f305191242850c698242a1f745c96d5e1c7d331640fc18fb846e11f6f"
+  },
+  {
+    "path": "index.html",
+    "sha256": "ab37ffb53435cd7e0281f2a19abfc79ef0e324e14ad387439480696de6a3632b"
+  },
+  {
+    "path": "prototype/app.js",
+    "sha256": "24d223d6debe4c76d1061ac3208ed03bc08274247f82e7f3895cd700088386c3"
+  },
+  {
+    "path": "prototype/data.js",
+    "sha256": "5f979bd75fd857a4ed2c48b7e899293badc062efc72f5eefbfdeeb4f98dade64"
+  },
+  {
+    "path": "prototype/index.html",
+    "sha256": "26f204ee87e6d468907711ed3b23aca48cdc3daaafa462d8fccd8d7ed5566319"
+  },
+  {
+    "path": "prototype/style.css",
+    "sha256": "71ecf32c66608b2b633eaae05b75cde25840f8e4151a069b598845e1cdc81656"
+  },
+  {
+    "path": "qwen-source/dist/assets/index-LUFpit32.css",
+    "sha256": "70d485cbfbe0c98ce8781a003675d63716dcb897adb1834b052eacfad5e710e1"
+  },
+  {
+    "path": "qwen-source/dist/assets/index-ur-60uIs.js",
+    "sha256": "aa72ac83765143916f0ed8521ce070ae540d0670466072b478c3eb6febf45df3"
+  },
+  {
+    "path": "qwen-source/dist/index.html",
+    "sha256": "21fa05fcf96d5d005ee4014870498424846160eedd92c3bb7aa11a4e2ae16a80"
+  },
+  {
+    "path": "qwen-source/index.html",
+    "sha256": "1fec9e741314ac29c8e3e51c3cd9e1b907011e4941ead148df5c854a32a5c789"
+  },
+  {
+    "path": "qwen-source/package-lock.json",
+    "sha256": "4823be15ae0bef7568b96dcf6630609f1353acf0a48ee528dd683bcb737d074b"
+  },
+  {
+    "path": "qwen-source/package.json",
+    "sha256": "e4a92770ff1b07c2668feca50d203b3b6a3e282121b4dc5bac401fddb64e14d6"
+  },
+  {
+    "path": "qwen-source/src/App.tsx",
+    "sha256": "53bd21e6dab7407a7efcfe6586f6cd0d08c5c4d7af7a4a724c8d973050e8726b"
+  },
+  {
+    "path": "qwen-source/src/index.css",
+    "sha256": "5b87a5f8a28ddb7dd872dbf9a7b1f74a777c34b16aaf48a41c7fdd67f61948ac"
+  },
+  {
+    "path": "qwen-source/src/main.tsx",
+    "sha256": "2b3de6c469f4b0a2114170520d388a270f4f6c249f17defb998b89a59f1f7630"
+  },
+  {
+    "path": "qwen-source/src/pages/AdminDashboard.tsx",
+    "sha256": "9c6cd99180e8df1d4dd39e86c082afb22455d422f01e10831c2f7ec6fb7f98d2"
+  },
+  {
+    "path": "qwen-source/src/pages/LandingPage.tsx",
+    "sha256": "40ed1f1820918c3a403192023444882d78baa55300424c762d651d654fc2e346"
+  },
+  {
+    "path": "qwen-source/src/pages/StaffDashboard.tsx",
+    "sha256": "3e4d9ded82db576ba97a2c5f3da4dccdd5dd0b2b1b70ec89870d460bf8cea401"
+  },
+  {
+    "path": "qwen-source/tsconfig.json",
+    "sha256": "a996f5c5a163a2185a38d68c8d3c293a7cbdcc66651846383d24b14ece360d0e"
+  },
+  {
+    "path": "qwen-source/vite.config.js",
+    "sha256": "7df742766a56f4cc86bc2e5e8d38d3e6d07da411ab393e2c753b9f0512e58097"
+  },
+  {
+    "path": "references/composite-apps.png",
+    "sha256": "3c263cd86524130a9fd756e09025600de2cf47988f3164be3e1f1ef74f5d6243"
+  },
+  {
+    "path": "references/composite-cms.png",
+    "sha256": "c74345ab04abed3cff10662cd61fbeff479e7f991bc2230927482982e67c1545"
+  },
+  {
+    "path": "references/composite-design.png",
+    "sha256": "00a072960cf3df3294639597020d16544be729d1a318a2da19e1d9e72a57d2a0"
+  },
+  {
+    "path": "references/composite-marketing.png",
+    "sha256": "0dbe5ed56ff867873716f8c36916ff58601daa32aefa8c5cc6e52dbbc344d599"
+  },
+  {
+    "path": "references/composite-platform.png",
+    "sha256": "5633c3966dee44f2e8b6f5863418c067581d890428d719f3b4f9ab7118f18d0e"
+  },
+  {
+    "path": "references/comprehensive-board.png",
+    "sha256": "eda2f425e57cf1bb0ed5eb4904758a53e4737da776ac3bf2127991d523b2bb2b"
+  },
+  {
+    "path": "references/desktop-erp.png",
+    "sha256": "755fb18f95af7b6b8a9179f5e61385c78891539cd86d32d859c3dc6695644057"
+  },
+  {
+    "path": "references/mobile-app.png",
+    "sha256": "d08c038ef4bb235f2314982b69227f71fa767470d90d224b2b9357c7e8b172d2"
+  },
+  {
+    "path": "references/super-admin.png",
+    "sha256": "028eb08274f36f6b749228f62ee7bece64038d3c47d43a6a766c2b0bc3584751"
+  },
+  {
+    "path": "references/tenant-dashboard.png",
+    "sha256": "dece4fa36089e76abbfb8cfbc7893e6e6377db426be0aa2dc3e39bc53b27ed35"
+  }
+]

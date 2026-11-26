@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10243c">
+  <title>KMSIT Koperasi | Design Prototype</title>
+  <link rel="icon" type="image/png" href="../brand/logo-original.png">
+  <link rel="stylesheet" href="style.css?v=20261127">
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand-lockup" href="../index.html" aria-label="Kembali ke Design Hub"><img id="logo" src="../brand/logo-original.png" alt="Logo original KMSIT Koperasi"><strong id="brand">KMSIT Koperasi</strong></a>
+    <div class="surface-select"><small id="surfaceName">RUANG KERJA</small><select id="surface" aria-label="Pilih ruang kerja"></select></div>
+    <div class="header-control"><small>ROLE SIMULASI</small><select id="role" aria-label="Pilih role"></select></div>
+    <div class="header-control tenant-control"><small>IDENTITAS TENANT</small><select id="tenantBrand" aria-label="Pilih branding tenant"></select></div>
+    <div class="header-control entitlement-control"><small>ENTITLEMENT</small><select id="planMode" aria-label="Simulasi entitlement"></select></div>
+    <div class="header-control state-control"><small>STATE PREVIEW</small><select id="state" aria-label="Simulasi state"><option>Normal</option><option>Loading</option><option>Empty</option><option>Error</option><option>Success</option><option>Offline</option><option>Permission denied</option></select></div>
+    <span class="prototype-badge"><i></i> Prototype lokal</span>
+  </header>
+  <div class="app-frame">
+    <aside id="nav" class="sidebar" aria-label="Navigasi modul"></aside>
+    <main id="view" class="app-content" tabindex="-1"></main>
+  </div>
+  <dialog id="modal" class="modal">
+    <form id="modalForm" method="dialog">
+      <div class="modal-head"><div><span class="eyebrow">TINDAKAN WORKFLOW</span><h2 id="mt">Form simulasi</h2></div><button type="button" class="close-button" onclick="$('modal').close()" aria-label="Tutup">×</button></div>
+      <div id="modalFields" class="modal-fields"></div>
+      <footer><button type="button" class="button secondary" value="cancel" onclick="$('modal').close()">Batal</button><button type="submit" class="button primary" value="save">Simpan simulasi</button></footer>
+    </form>
+  </dialog>
+  <dialog id="receiptDialog" class="modal receipt-dialog"><div id="receiptPreview"></div></dialog>
+  <div id="filterPanel" class="filter-panel" hidden><strong>Filter halaman</strong><label>Status<select><option>Semua status</option><option>Review</option><option>Aktif</option><option>Menunggu</option></select></label><button class="button secondary" onclick="$('filterPanel').hidden=true">Tutup</button></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="workflows.js?v=20261127"></script>
+  <script src="app.js?v=20261127"></script>
+</body>
+</html>

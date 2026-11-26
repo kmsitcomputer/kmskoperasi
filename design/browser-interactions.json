@@ -1,0 +1,76 @@
+{
+  "browser": "Safari 27.2 via safaridriver",
+  "checks": [
+    {
+      "check": "neutral_login_no_dashboard_cards",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "login_to_cooperative_selection",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "cooperative_to_role_selection",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "staff_role_switch_brand",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "table_search_filter",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "form_modal_open",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "form_modal_cancel",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "pos_screen",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "pos_add_item",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "pos_va_payment_simulation",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "empty_state",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "whatsapp_pairing_action_opens_simulation_modal",
+      "result": true,
+      "evidence": true
+    },
+    {
+      "check": "ai_bookkeeper_approval_destination_registered",
+      "result": true,
+      "evidence": true
+    }
+  ],
+  "passed": 13,
+  "total": 13,
+  "limitations": [
+    "AI Bookkeeper approval page is registered but still uses shared generic template.",
+    "WhatsApp pairing is a simulation modal; no live gateway or QR was generated."
+  ]
+}

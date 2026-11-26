@@ -1,0 +1,22 @@
+{
+  "status": "proposed",
+  "source": "docs/design-tokens-proposed.json",
+  "brand": {
+    "platformName": "KMSIT Koperasi",
+    "tenantBrandingAfterAuthentication": true,
+    "mobileUniversalLoginNeutral": true
+  },
+  "color": {
+    "navy": "#0B192F",
+    "blue": "#0099EF",
+    "green": "#52C900",
+    "orange": "#FF9800",
+    "surface": "#142941",
+    "border": "#34506B",
+    "text": "#E7EFFF",
+    "muted": "#A6BED5"
+  },
+  "typography": { "fontFamily": "system-ui, sans-serif", "scale": { "body": "14px", "heading": "28px", "headingMobile": "22px" } },
+  "layout": { "sidebarWidth": "245px", "mobileBreakpoint": "760px", "cardRadius": "14px", "controlRadius": "8px" },
+  "validation": "Proposed values. Contrast, type scale, and responsive tokens require visual verification and owner review."
+}

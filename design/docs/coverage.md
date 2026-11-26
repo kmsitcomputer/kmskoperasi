@@ -1,0 +1,1 @@
+All 30 modules represented by shared template; 287 registered views. Detailed bespoke workflows and exhaustive submenu reconciliation remain incomplete. Proposed hero and icons included; official emblem and original separate hero assets unavailable. Design Lock pending.
